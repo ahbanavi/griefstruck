@@ -53,7 +53,8 @@ is deployed next to the bot and served as the Mini App at
   shorthand for `{ "source": "dist" }`.
   `"static": false` removes the deployed site on the next push.
 - **Build before you push.** `push` uploads the folder as it is on disk; it never
-  runs the build. `npm run deploy` (build + push) is the safe default.
+  runs the build. `npm run deploy` is only `tgcloud push` in this project, so a
+  front-end has to be built first.
 - The front-end is ordinary browser code with npm packages — none of the
   `tgcloud/` module rules apply to it, and `tgcloud/` modules can't import it.
   It talks to the bot's code only through **endpoints** (below).
